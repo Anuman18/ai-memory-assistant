@@ -2,4 +2,4 @@
 __pycache__/
 node_modules/
 vector_db/
-dist/
+dist/backend/.env
